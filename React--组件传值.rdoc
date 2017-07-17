@@ -12,6 +12,7 @@
 <script type="text/babel">
         var MyHeader=React.createClass({
             render:function(){
+                //通过this.props传值
                 return <h2>{this.props.myTitle}</h2>
             }
         });
