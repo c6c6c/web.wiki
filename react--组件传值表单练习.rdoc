@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title></title>
+    <script src="js/react.js"></script>
+    <script src="js/react-dom.js"></script>
+    <script src="js/browser.min.js"></script>
+</head>
+<body>
+<div id="example"></div>
+<script type="text/babel">
+var UnameLabel=React.createClass({
+  render:function(){
+    return <label>{this.props.labelName}</label>
+  }
+});
+var UnameInput=React.createClass({
+  render:function(){
+    return <input type="text" placeholder={this.props.inputPlace}/>
+  }
+});
+var ButtonLogin=React.createClass({
+  render:function(){
+    return <button>{this.props.btnName}</button>
+  }
+});
+var LoginComponent=React.createClass({
+  render:function(){
+    return <form>
+      <UnameLabel labelName="名字"></UnameLabel>
+      <UnameInput inputPlace="请输入用户名"></UnameInput>
+      <br/>
+      <UnameLabel labelName="密码"></UnameLabel>
+      <UnameInput inputPlace="请输入密码"></UnameInput>
+      <br/>
+      <ButtonLogin btnName="登录"></ButtonLogin>
+      <ButtonLogin btnName="注册"></ButtonLogin>
+    </form>
+  }
+});
+  ReactDOM.render(
+   <LoginComponent></LoginComponent>,
+    document.getElementById("example")
+  )
+
+</script>
+</body>
+</html>
