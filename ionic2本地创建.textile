@@ -1,0 +1,5 @@
+启动
+C:\web> cd F:\web\template
+F:\web\template>F:\web\ionic.cmd serve -l
+创建一个页面
+F:\web\template>F:\web\ionic.cmd g page elm-index
